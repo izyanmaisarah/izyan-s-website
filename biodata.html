@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata | Izyan Maisarah</title>
+
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem('portfolio-theme');
+                document.documentElement.setAttribute(
+                    'data-theme',
+                    savedTheme === 'light' ? 'light' : 'dark'
+                );
+            } catch (error) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="styles/biodata.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="top"></body>
+<body>
+<div class="page-shell">
+
+    <!-- BACKGROUND DECORATIONS -->
+    <div class="grid-decoration"></div>
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+
+    <span class="spark spark-one">✦</span>
+    <span class="spark spark-two">✧</span>
+    <span class="spark spark-three">✦</span>
+    <span class="plus plus-one">+</span>
+    <span class="plus plus-two">+</span>
+
+    <div class="y2k-star star-a">✦</div>
+    <div class="y2k-star star-b">✧</div>
+    <div class="y2k-star star-c">✷</div>
+
+    <div class="y2k-mini mini-a">✧</div>
+    <div class="y2k-mini mini-b">✦</div>
+    <div class="y2k-mini mini-c">✧</div>
+
+    <div class="chrome-text">✳</div>
+    <div class="y2k-cross">×</div>
+    <div class="y2k-cross cross-two">+</div>
+
+    <!-- NAVIGATION -->
+    <header class="topbar">
+
+        <div class="clock-wrap">
+            <span class="clock-slash">\</span>
+            <div class="clock-pill" id="clock">--:--:-- AM</div>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html">HOME</a>
+            <a class="active" href="biodata.html">BIODATA</a>
+            <a href="education.html">EDUCATION</a>
+            <a href="experience.html">EXPERIENCE</a>
+            <a href="family.html">FAMILY</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+        <a class="top-plus" href="contact.html">+</a>
+    </header>
+
+    <!-- SEARCH BAR -->
+    <section class="portfolio-search-section">
+        <div class="portfolio-search-wrap">
+
+            <form class="portfolio-search-form" id="portfolioSearchForm">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-4-4"></path>
+                </svg>
+
+                <input
+                    type="search"
+                    id="portfolioSearchInput"
+                    placeholder="Search my portfolio..."
+                    autocomplete="off"
+                >
+
+                <button type="submit">SEARCH</button>
+            </form>
+
+            <div
+                class="portfolio-search-results"
+                id="portfolioSearchResults">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="biodata-main">
+
+        <section class="intro-heading">
+            <p class="eyebrow">A LITTLE INTRODUCTION</p>
+            <h1>ABOUT <span>ME</span></h1>
+        </section>
+
+        <!-- PROFILE -->
+        <section class="profile-layout">
+
+            <div class="profile-side">
+
+                <div class="photo-frame">
+                    <img src="images/yan.jpg" alt="Izyan Maisarah">
+                    <span class="photo-index">PROFILE PHOTO</span>
+                </div>
+
+                <div class="name-block">
+                    <p class="small-label">HELLO, I'M</p>
+
+                    <h2>
+                        Izyan<br>
+                        Maisarah<span></span>
+                    </h2>
+
+                    <p class="role">
+                        Information Management Student
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="details-side">
+
+                <div class="about-card">
+                    <div class="card-heading">
+                        <span class="section-number">01</span>
+                        <h3>WHO AM I?</h3>
+                        <span class="heading-line"></span>
+                    </div>
+
+                    <p class="about-copy">
+                        I am a <strong>final-year Diploma in Information Management student</strong> with a strong passion for bridging information governance, web development, and visual design. With hands-on experience in building data-driven systems, managing digital records, and designing user-centric interfaces, I focus on transforming complex data into structured, actionable, and visually engaging digital solutions. Driven and detail-oriented, I aim to contribute my technical and analytical skills to dynamic organizations.
+                    </p>
+                </div>
+
+                <!-- PERSONAL DETAILS -->
+                <div class="details-card">
+
+                    <div class="card-heading">
+                        <span class="section-number">02</span>
+                        <h3>PERSONAL DETAILS</h3>
+                        <span class="heading-line"></span>
+                    </div>
+
+                    <div class="details-table-wrapper">
+                        <table class="personal-table">
+                            <tbody>
+                                <tr>
+                                    <th>FULL NAME</th>
+                                    <td>IZYAN MAISARAH BINTI AHMAD RAFIKIN</td>
+                                </tr>
+                                <tr>
+                                    <th>AGE</th>
+                                    <td>20 YEARS OLD</td>
+                                </tr>
+                                <tr>
+                                    <th>DATE OF BIRTH</th>
+                                    <td>xx xxxxxxxx xxxx</td>
+                                </tr>
+                                <tr>
+                                    <th>PLACE OF BIRTH</th>
+                                    <td>xxxxxx, xxxxxxxxxx</td>
+                                </tr>
+                                <tr>
+                                    <th>NATIONALITY</th>
+                                    <td>MALAYSIAN</td>
+                                </tr>
+                                <tr>
+                                    <th>LANGUAGES</th>
+                                    <td>BAHASA MELAYU</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- QUOTE -->
+                <div class="quote-card">
+                    <span class="quote-mark">“</span>
+
+                    <p>
+                        <i>Every experience is a chance to learn,
+                        grow and become better.</i>
+                    </p>
+
+                    <span class="quote-caption">
+                        — izyan's vision
+                    </span>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills-card">
+
+        <div class="card-heading">
+            <span class="section-number">03</span>
+            <h3>MY SKILLS</h3>
+            <span class="heading-line"></span>
+        </div>
+
+        <p class="skills-intro">
+            Things I enjoy learning and developing.
+        </p>
+
+        <div class="skills-content">
+
+            <div class="skill-column">
+                <h4>✧ TECHNICAL SKILLS</h4>
+
+                <ul style="list-style-type:disc;">
+                    <li>Graphic Design</li>
+                    <li>Digital Content Creation</li>
+                    <li>Microsoft Office</li>
+                    <li>Information Management</li>
+                    <li>Video Editing</li>
+                </ul>
+            </div>
+
+            <div class="skill-column">
+                <h4>✧ PERSONAL SKILLS</h4>
+
+                <ul style="list-style-type:square;">
+                    <li>Communication</li>
+                    <li>Teamwork</li>
+                    <li>Creativity</li>
+                    <li>Time Management</li>
+                    <li>Problem Solving</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>© 2026 IZYAN MAISARAH. ALL RIGHTS RESERVED.</p>
+
+        <span class="footer-symbol">++</span>
+
+       <div class="social-links">
+    <a href="#top">MOVE TO TOP ↑</a>
+</div>
+
+    </footer>
+
+</div>
+
+<!-- LIVE CLOCK -->
+<script>
+    function updateClock() {
+        const now = new Date();
+
+        document.getElementById("clock").textContent =
+            now.toLocaleTimeString("en-US", {
+                hour: "2-digit",
+                minute: "2-digit",
+                second: "2-digit",
+                hour12: true
+            });
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+</script>
+
+<script src="scripts/search.js" defer></script>
+
+</body>
+</html>

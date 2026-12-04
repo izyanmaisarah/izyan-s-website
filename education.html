@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Education | Izyan Maisarah</title>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- LOAD SAVED DARK / LIGHT THEME -->
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem("portfolio-theme");
+
+                document.documentElement.setAttribute(
+                    "data-theme",
+                    savedTheme === "light" ? "light" : "dark"
+                );
+
+            } catch (error) {
+                document.documentElement.setAttribute("data-theme", "dark");
+            }
+        })();
+    </script>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/education.css">
+
+</head>
+<body id="top"></body>
+<body>
+
+<div class="page-shell">
+
+    <!-- BACKGROUND DECORATIONS -->
+
+    <div class="grid-decoration"></div>
+
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+
+    <span class="spark spark-one">✦</span>
+    <span class="spark spark-two">✧</span>
+    <span class="spark spark-three">✦</span>
+
+    <span class="plus plus-one">+</span>
+    <span class="plus plus-two">+</span>
+
+
+    <!-- Y2K DECORATIONS -->
+
+    <div class="y2k-star star-a">✦</div>
+    <div class="y2k-star star-b">✧</div>
+    <div class="y2k-star star-c">✷</div>
+
+    <div class="y2k-mini mini-a">✧</div>
+    <div class="y2k-mini mini-b">✦</div>
+    <div class="y2k-mini mini-c">✧</div>
+
+    <div class="chrome-text">✳</div>
+
+    <div class="y2k-cross cross-one">×</div>
+    <div class="y2k-cross cross-two">+</div>
+
+
+    <!-- TOP NAVIGATION -->
+
+    <header class="topbar">
+
+        <div class="clock-wrap">
+
+            <span class="clock-slash">\</span>
+
+            <div class="clock-pill" id="clock">
+                --:--:-- AM
+            </div>
+
+        </div>
+
+
+        <nav class="navigation">
+
+            <a href="index.html">HOME</a>
+
+            <a href="biodata.html">BIODATA</a>
+
+            <a class="active" href="education.html">EDUCATION</a>
+
+            <a href="experience.html">EXPERIENCE</a>
+
+            <a href="family.html">FAMILY</a>
+
+            <a href="gallery.html">GALLERY</a>
+
+            <a href="contact.html">CONTACT</a>
+
+        </nav>
+
+
+        <a class="top-plus" href="contact.html">+</a>
+
+    </header>
+
+
+    <!-- PORTFOLIO SEARCH BAR -->
+
+    <section class="portfolio-search-section">
+
+        <div class="portfolio-search-wrap">
+
+            <form class="portfolio-search-form" id="portfolioSearchForm">
+
+                <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-4-4"></path>
+                </svg>
+
+                <input
+                    type="search"
+                    id="portfolioSearchInput"
+                    placeholder="Search my portfolio..."
+                    autocomplete="off"
+                >
+
+                <button type="submit">SEARCH</button>
+
+            </form>
+
+            <div
+                class="portfolio-search-results"
+                id="portfolioSearchResults"
+            ></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN EDUCATION CONTENT -->
+
+    <main class="education-main">
+
+
+        <!-- PAGE HEADING -->
+
+        <section class="intro-heading">
+
+            <p class="eyebrow">
+                MY LEARNING JOURNEY
+            </p>
+
+            <h1>
+                EDUCATION <span>TIMELINE</span>
+            </h1>
+
+            <p class="intro-copy">
+                Every step, every lesson and every experience
+                has shaped the person I am today.
+            </p>
+
+            <div class="heading-accent"></div>
+
+        </section>
+
+
+        <!-- EDUCATION CARDS -->
+
+        <section class="education-grid">
+
+
+            <!-- PRIMARY SCHOOL -->
+
+            <article class="education-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="images/SKDDH.jpg"
+                        alt="Sekolah Kebangsaan Dato Demang Hussin"
+                    >
+
+                    <!-- NORMAL IMAGE TEXT -->
+
+                    <div class="image-caption">
+
+                        <span class="chapter">
+                            CHAPTER 01
+                        </span>
+
+                        <h2>
+                            Primary School
+                        </h2>
+
+                        <p>
+                            Where my journey began
+                        </p>
+
+                    </div>
+
+
+                    <!-- FADE OVERLAY -->
+
+                    <div class="image-overlay">
+
+                        <div class="overlay-content">
+
+                            <span class="overlay-number">
+                                01
+                            </span>
+
+                            <span class="overlay-year">
+                                2013 — 2018
+                            </span>
+
+                            <h3>
+                                Sekolah Kebangsaan<br>
+                                Dato Demang Hussin
+                            </h3>
+
+                            <p class="location">
+                                Bukit Katil, Melaka
+                            </p>
+
+                            <div class="overlay-line"></div>
+
+                            <p class="description">
+                                This is where my educational journey
+                                began. My primary school years helped
+                                build the foundation of my knowledge,
+                                confidence and love for learning.
+                            </p>
+
+                            <!-- LOCATION BUTTON -->
+
+                            <button class="location-btn"
+                                data-school="Sekolah Kebangsaan Dato Demang Hussin"
+                                data-location="Sekolah Kebangsaan Dato Demang Hussin, Bukit Katil, Melaka, Malaysia">
+
+                                <span>VIEW LOCATION</span>
+                                <span>↗</span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD BOTTOM -->
+
+                <div class="card-bottom">
+
+                    <span class="year">
+                        2013 — 2018
+                    </span>
+
+                    <span class="education-level">
+                        PRIMARY EDUCATION
+                    </span>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- SECONDARY SCHOOL -->
+
+            <article class="education-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="images/SISME.jpg"
+                        alt="SBPI Selandar"
+                    >
+
+                    <div class="image-caption">
+
+                        <span class="chapter">
+                            CHAPTER 02
+                        </span>
+
+                        <h2>
+                            Secondary School
+                        </h2>
+
+                        <p>
+                            A chapter of growth
+                        </p>
+
+                    </div>
+
+
+                    <!-- FADE OVERLAY -->
+
+                    <div class="image-overlay">
+
+                        <div class="overlay-content">
+
+                            <span class="overlay-number">
+                                02
+                            </span>
+
+                            <span class="overlay-year">
+                                2019 — 2023
+                            </span>
+
+                            <h3>
+                                Sekolah Berasrama Penuh<br>
+                                Integrasi Selandar
+                            </h3>
+
+                            <p class="location">
+                                Selandar, Melaka
+                            </p>
+
+                            <div class="overlay-line"></div>
+
+                            <p class="description">
+                                Completed my secondary education in the
+                                <strong>Pure Science stream</strong> at a
+                                boarding school environment. This rigorous
+                                journey fostered strong analytical thinking,
+                                discipline, and problem-solving skills that
+                                built the foundation for my academic path.
+                            </p>
+
+                            <!-- LOCATION BUTTON -->
+
+                            <button class="location-btn"
+                                data-school="Sekolah Berasrama Penuh Integrasi Selandar"
+                                data-location="Sekolah Berasrama Penuh Integrasi Selandar, Selandar, Melaka, Malaysia">
+
+                                <span>VIEW LOCATION</span>
+                                <span>↗</span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card-bottom">
+
+                    <span class="year">
+                        2019 — 2023
+                    </span>
+
+                    <span class="education-level">
+                        SECONDARY EDUCATION
+                    </span>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- UNIVERSITY -->
+
+            <article class="education-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="images/UITMCJ.jpg"
+                        alt="Universiti Teknologi MARA Kampus Segamat"
+                    >
+
+                    <div class="image-caption">
+
+                        <span class="chapter">
+                            CHAPTER 03
+                        </span>
+
+                        <h2>
+                            University
+                        </h2>
+
+                        <p>
+                            Building my future
+                        </p>
+
+                    </div>
+
+
+                    <!-- FADE OVERLAY -->
+
+                    <div class="image-overlay">
+
+                        <div class="overlay-content">
+
+                            <span class="overlay-number">
+                                03
+                            </span>
+
+                            <span class="overlay-year">
+                                2024 — PRESENT
+                            </span>
+
+                            <h3>
+                                Universiti Teknologi MARA<br>
+                                Kampus Segamat
+                            </h3>
+
+                            <p class="location">
+                                Faculty of Information Science
+                            </p>
+
+                            <div class="overlay-line"></div>
+
+                            <p class="description">
+                                <strong>Final-year Diploma in Information
+                                Management student</strong>, specializing
+                                in records management, database systems,
+                                and digital content technologies.
+                            </p>
+
+                            <!-- LOCATION BUTTON -->
+
+                            <button class="location-btn"
+                                data-school="Universiti Teknologi MARA Kampus Segamat"
+                                data-location="Universiti Teknologi MARA Kampus Segamat, Johor, Malaysia">
+
+                                <span>VIEW LOCATION</span>
+                                <span>↗</span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card-bottom">
+
+                    <span class="year">
+                        2024 — PRESENT
+                    </span>
+
+                    <span class="education-level">
+                        HIGHER EDUCATION
+                    </span>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+
+
+        <!-- INTERACTIVE SCHOOL LOCATION MAP -->
+
+        <section class="school-map-section" id="schoolMap">
+
+            <div class="map-heading">
+
+                <p class="eyebrow">
+                    EXPLORE MY EDUCATION JOURNEY
+                </p>
+
+                <h2>
+                    SCHOOL <span>LOCATION</span>
+                </h2>
+
+                <p id="map-description">
+                    Select a school to discover its location.
+                </p>
+
+            </div>
+
+
+            <!-- GOOGLE MAP CONTAINER -->
+
+            <div class="map-card">
+
+                <div class="map-topbar">
+
+                    <span class="map-dot"></span>
+
+                    <span id="map-school-name">
+                        SCHOOL LOCATION
+                    </span>
+
+                    <span class="map-icon">
+                        ✧
+                    </span>
+
+                </div>
+
+                <iframe
+                    id="schoolMapFrame"
+                    src="about:blank"
+                    title="School Location Map"
+                    loading="lazy"
+                    allowfullscreen
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- BOTTOM QUOTE -->
+
+        <section class="journey-quote">
+
+            <span class="quote-star">✦</span>
+
+            <p>
+                “Live as if you will die tomorrow.
+                Learn as if you will live forever.”
+            </p>
+
+            <span class="quote-small">
+                — Mahatma Gandhi
+            </span>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 IZYAN MAISARAH.
+            ALL RIGHTS RESERVED.
+        </p>
+
+        <span class="footer-symbol">
+            ++
+        </span>
+
+        <div class="social-links">
+    <a href="#top">MOVE TO TOP ↑</a>
+</div>
+
+    </footer>
+
+
+</div>
+
+
+
+<!-- LIVE CLOCK -->
+
+<script>
+
+function updateClock() {
+
+    const now = new Date();
+
+    document.getElementById("clock").textContent =
+        now.toLocaleTimeString("en-US", {
+
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: true
+
+        });
+
+}
+
+updateClock();
+
+setInterval(updateClock, 1000);
+
+</script>
+
+
+
+<!-- INTERACTIVE SCHOOL LOCATION MAP -->
+
+<script>
+
+const locationButtons =
+    document.querySelectorAll(".location-btn");
+
+const schoolMapFrame =
+    document.getElementById("schoolMapFrame");
+
+const mapDescription =
+    document.getElementById("map-description");
+
+const mapSchoolName =
+    document.getElementById("map-school-name");
+
+
+locationButtons.forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        const school = this.dataset.school;
+
+        const location = this.dataset.location;
+
+
+        // LOAD SELECTED SCHOOL LOCATION
+
+        schoolMapFrame.src =
+            "https://maps.google.com/maps?q=" +
+            encodeURIComponent(location) +
+            "&output=embed";
+
+
+        // UPDATE MAP INFORMATION
+
+        mapSchoolName.textContent = school;
+
+        mapDescription.textContent =
+            "Explore the location of " + school;
+
+
+        // REMOVE PREVIOUS SELECTED BUTTON
+
+        document.querySelectorAll(".location-btn").forEach(btn => {
+
+            btn.classList.remove("selected");
+
+        });
+
+
+        // HIGHLIGHT SELECTED BUTTON
+
+        this.classList.add("selected");
+
+
+        // SCROLL TO MAP
+
+        document.getElementById("schoolMap").scrollIntoView({
+
+            behavior: "smooth",
+            block: "start"
+
+        });
+
+    });
+
+});
+
+</script>
+<script src="scripts/search.js" defer></script>
+
+</body>
+</html>
