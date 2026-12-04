@@ -1,0 +1,1396 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+
+    min-height: 100vh;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 35px 65px;
+
+    position: relative;
+    overflow: hidden;
+
+    color: #fff4f8;
+
+    background:
+        radial-gradient(
+            ellipse at 8% 10%,
+            rgba(214, 75, 135, 0.30),
+            transparent 38%
+        ),
+        radial-gradient(
+            ellipse at 95% 85%,
+            rgba(255, 220, 234, 0.10),
+            transparent 42%
+        ),
+        linear-gradient(
+            135deg,
+            #4f0329 0%,
+            #6f0c3d 48%,
+            #4d0327 100%
+        );
+
+    transition:
+        background 0.4s ease,
+        color 0.4s ease;
+}
+
+
+/* =========================================
+   2. BACKGROUND DECORATIONS
+========================================= */
+
+.bg-grid {
+    position: absolute;
+
+    top: 95px;
+    left: 0;
+
+    width: 310px;
+    height: 350px;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.12) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.12) 1px,
+            transparent 1px
+        );
+
+    background-size: 25px 25px;
+
+    mask-image: linear-gradient(
+        to right,
+        black,
+        transparent
+    );
+
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+/* BACKGROUND RINGS */
+
+body::after {
+    content: "";
+
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    right: -300px;
+    bottom: -260px;
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 20px rgba(255, 255, 255, 0.04),
+        0 0 0 45px rgba(255, 255, 255, 0.04),
+        0 0 0 70px rgba(255, 255, 255, 0.04);
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   3. HEADER & NAVIGATION
+========================================= */
+
+header {
+    position: relative;
+    z-index: 10;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    height: 50px;
+
+    flex-shrink: 0;
+}
+
+
+/* LIVE CLOCK */
+
+.clock-display {
+    position: absolute;
+
+    top: 28px;
+    left: 0;
+
+    min-width: 162px;
+
+    padding: 9px 17px;
+
+    text-align: center;
+
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+
+    color: #fff2f6;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 30px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+/* NAVIGATION */
+
+nav {
+    position: absolute;
+
+    top: 28px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 32px;
+
+    white-space: nowrap;
+}
+
+
+/* NAV LINKS */
+
+nav a {
+    position: relative;
+
+    text-decoration: none;
+    text-transform: uppercase;
+
+    color: #fff2f6;
+
+    font-size: 0.85rem;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    transition: all 0.3s ease;
+}
+
+
+/* NAV UNDERLINE */
+
+nav a::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: -9px;
+    left: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: #f2a7bf;
+
+    transition: width 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #f2a7bf;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+
+/* HEADER PLUS */
+
+.header-star {
+    position: absolute;
+
+    top: 23px;
+    right: 0;
+
+    color: #fff4f8;
+
+    font-size: 23px;
+    font-weight: 600;
+}
+
+
+
+
+
+/* =========================================
+   5. MAIN HERO SECTION
+========================================= */
+
+.hero-section {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    flex: 1;
+    min-height: 0;
+}
+
+.hero-center {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+}
+
+
+/* =========================================
+   6. DECORATIVE GLOBE
+========================================= */
+
+.hero-section::before {
+    content: "";
+
+    position: absolute;
+
+    top: 3%;
+    left: -65px;
+
+    width: 190px;
+    height: 160px;
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent 48%,
+            rgba(255, 255, 255, 0.28) 49%,
+            rgba(255, 255, 255, 0.28) 50%,
+            transparent 51%
+        ),
+        linear-gradient(
+            0deg,
+            transparent 48%,
+            rgba(255, 255, 255, 0.28) 49%,
+            rgba(255, 255, 255, 0.28) 50%,
+            transparent 51%
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0 22px,
+            rgba(255, 255, 255, 0.18) 23px 24px,
+            transparent 25px 40px
+        );
+
+    transform: rotate(-8deg);
+
+    opacity: 0.7;
+
+    z-index: 0;
+
+    pointer-events: none;
+}
+
+
+/* DECORATIVE STAR */
+
+.hero-section::after {
+    content: "✦";
+
+    position: absolute;
+
+    top: 18%;
+    right: 8%;
+
+    color: rgba(255, 255, 255, 0.9);
+
+    font-size: 75px;
+
+    text-shadow: 2px 3px 5px rgba(30, 40, 30, 0.35);
+
+    animation: sparkle 3s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   7. FLOATING STARS
+========================================= */
+
+.sparkle {
+    position: absolute;
+
+    z-index: 3;
+
+    color: #ffe7a3;
+
+    text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.3);
+
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+.star-1 {
+    top: 22%;
+    left: 10%;
+
+    font-size: 35px;
+}
+
+.star-2 {
+    top: 58%;
+    left: 22%;
+
+    font-size: 22px;
+
+    animation-delay: 1s;
+}
+
+.star-3 {
+    top: 25%;
+    right: 14%;
+
+    font-size: 42px;
+
+    animation-delay: 1.5s;
+}
+
+.star-4 {
+    bottom: 18%;
+    right: 25%;
+
+    font-size: 38px;
+
+    animation-delay: 0.5s;
+}
+
+
+/* =========================================
+   8. NAME ABOVE PORTFOLIO
+========================================= */
+
+.hero-name-top {
+    position: absolute;
+
+    top: 15%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 4;
+
+    color: #f2a7bf;
+
+    font-size: 1.3rem;
+    font-weight: 800;
+
+    letter-spacing: 6px;
+
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    animation: fadeIn 1s ease forwards;
+}
+
+
+/* =========================================
+   9. PORTFOLIO TITLE
+========================================= */
+
+.title-container {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 90vw;
+    max-width: 1500px;
+}
+
+
+/* MAIN TITLE */
+
+.title-big {
+    display: inline-block;
+
+    z-index: 1;
+
+    color: #fff4f8;
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 22vw;
+    letter-spacing: 10px;
+
+    line-height: 0.8;
+
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    user-select: none;
+
+    animation: writeText 2.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+
+/* METALLIC ORBIT */
+
+.title-container::before {
+    content: "";
+
+    position: absolute;
+
+    width: 108%;
+    height: 48%;
+
+    border: 3px solid rgba(255, 255, 255, 0.8);
+
+    border-top-color: #a9a0a7;
+    border-bottom-color: #ffffff;
+
+    border-radius: 50%;
+
+    transform: rotate(-10deg);
+
+    z-index: 2;
+
+    box-shadow:
+        0 2px 3px rgba(0, 0, 0, 0.25),
+        inset 0 2px 3px rgba(255, 255, 255, 0.8);
+
+    pointer-events: none;
+
+    animation: orbitAppear 2s ease forwards;
+}
+
+
+/* =========================================
+   10. Y2K DECORATIVE ELEMENTS
+========================================= */
+
+.deco-star {
+    position: absolute;
+
+    z-index: 4;
+
+    color: rgba(255, 255, 255, 0.95);
+
+    text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.4);
+
+    pointer-events: none;
+
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+.star-one {
+    top: 28%;
+    left: 3%;
+
+    font-size: 45px;
+}
+
+.star-two {
+    bottom: 20%;
+    left: 15%;
+
+    font-size: 32px;
+
+    animation-delay: 1s;
+}
+
+.star-three {
+    top: 35%;
+    right: 8%;
+
+    font-size: 35px;
+
+    animation-delay: 1.5s;
+}
+
+.star-four {
+    bottom: 12%;
+    right: 25%;
+
+    font-size: 48px;
+
+    animation-delay: 0.5s;
+}
+
+
+/* =========================================
+   11. CHECKERBOARD DECORATIONS
+========================================= */
+
+.checker-decoration {
+    position: absolute;
+
+    font-size: 25px;
+    letter-spacing: -5px;
+
+    color: rgba(255, 244, 248, 0.65);
+
+    transform: rotate(15deg);
+
+    pointer-events: none;
+}
+
+.checker-left {
+    bottom: 25%;
+    left: 0;
+}
+
+.checker-right {
+    bottom: 8%;
+    right: 18%;
+}
+
+
+/* PIXEL CHECKER */
+
+.pixel-checker {
+    position: absolute;
+
+    z-index: 2;
+
+    color: #fff4f8;
+
+    font-size: 17px;
+}
+
+.checkered-left {
+    top: 38%;
+    left: 0;
+}
+
+.checkered-right {
+    bottom: 24%;
+    right: 20%;
+}
+
+
+/* SIDE STARS */
+
+.side-stars {
+    position: absolute;
+
+    top: 38%;
+    left: 0;
+
+    color: #fff4f8;
+
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   12. BARCODE DECORATION
+========================================= */
+
+.barcode-tag {
+    position: absolute;
+
+    top: 42%;
+    right: -5%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+
+    width: 35px;
+    height: 145px;
+
+    z-index: 3;
+
+    opacity: 0.6;
+}
+
+.barcode-tag span {
+    display: block;
+
+    width: 100%;
+    height: 2px;
+
+    background: #fff4f8;
+}
+
+
+/* =========================================
+   13. FOOTER
+========================================= */
+
+footer {
+    position: relative;
+    z-index: 10;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    min-height: 35px;
+
+    flex-shrink: 0;
+}
+
+
+/* COPYRIGHT */
+
+.copyright-text {
+    color: rgba(255, 240, 246, 0.84);
+
+    font-size: 0.78rem;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+
+/* FOOTER PLUS */
+
+.footer-star {
+    position: absolute;
+
+    top: 50%;
+    left: 60%;
+
+    transform: translate(-50%, -50%);
+
+    color: #fff4f8;
+
+    font-size: 25px;
+    font-weight: 600;
+}
+
+
+/* SOCIAL MEDIA */
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons a {
+    color: #fff4f8;
+
+    font-size: 1.3rem;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #f2a7bf;
+
+    transform: translateY(-3px) scale(1.15);
+}
+
+
+/* =========================================
+   14. ANIMATIONS
+========================================= */
+
+@keyframes writeText {
+
+    0% {
+        clip-path: inset(0 100% 0 0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    100% {
+        clip-path: inset(0 0 0 0);
+        opacity: 1;
+    }
+}
+
+
+@keyframes fadeIn {
+
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+
+@keyframes sparkle {
+
+    0%, 100% {
+        opacity: 0.55;
+        transform: scale(0.9);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+}
+
+
+@keyframes orbitAppear {
+
+    from {
+        opacity: 0;
+        transform: rotate(-20deg) scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: rotate(-10deg) scale(1);
+    }
+}
+
+
+/* =========================================
+   15. LIGHT MODE
+========================================= */
+
+html[data-theme="light"] body {
+    color: #54243b;
+
+    background:
+        radial-gradient(
+            ellipse at 8% 10%,
+            rgba(232, 151, 180, 0.28),
+            transparent 38%
+        ),
+        radial-gradient(
+            ellipse at 95% 85%,
+            rgba(255, 255, 255, 0.75),
+            transparent 42%
+        ),
+        linear-gradient(
+            135deg,
+            #fff8fa 0%,
+            #fbe8ef 48%,
+            #f6dce6 100%
+        );
+}
+
+
+/* BACKGROUND GRID */
+
+html[data-theme="light"] .bg-grid {
+    background-image:
+        linear-gradient(
+            rgba(126, 56, 88, 0.12) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(126, 56, 88, 0.12) 1px,
+            transparent 1px
+        );
+}
+
+
+/* BACKGROUND RINGS */
+
+html[data-theme="light"] body::after {
+    border-color: rgba(126, 56, 88, 0.30);
+
+    box-shadow:
+        0 0 0 20px rgba(126, 56, 88, 0.05),
+        0 0 0 45px rgba(126, 56, 88, 0.05),
+        0 0 0 70px rgba(126, 56, 88, 0.05);
+}
+
+
+/* NAVIGATION */
+
+html[data-theme="light"] nav a {
+    color: #6c304c;
+}
+
+html[data-theme="light"] nav a:hover,
+html[data-theme="light"] nav a.active {
+    color: #c65380;
+}
+
+html[data-theme="light"] nav a::after {
+    background: #cf668d;
+}
+
+
+/* CLOCK */
+
+html[data-theme="light"] .clock-display {
+    color: #6c304c;
+
+    background: rgba(255, 255, 255, 0.72);
+
+    border-color: rgba(112, 43, 76, 0.18);
+
+    box-shadow: 0 4px 15px rgba(128, 58, 87, 0.08);
+}
+
+
+/* HEADER & FOOTER */
+
+html[data-theme="light"] .header-star,
+html[data-theme="light"] .footer-star {
+    color: #783651;
+}
+
+html[data-theme="light"] .copyright-text {
+    color: #80536a;
+}
+
+html[data-theme="light"] .social-icons a {
+    color: #783651;
+}
+
+html[data-theme="light"] .social-icons a:hover {
+    color: #c65380;
+}
+
+
+/* HERO GLOBE */
+
+html[data-theme="light"] .hero-section::before {
+    border-color: rgba(126, 56, 88, 0.30);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent 48%,
+            rgba(126, 56, 88, 0.20) 49%,
+            rgba(126, 56, 88, 0.20) 50%,
+            transparent 51%
+        ),
+        linear-gradient(
+            0deg,
+            transparent 48%,
+            rgba(126, 56, 88, 0.20) 49%,
+            rgba(126, 56, 88, 0.20) 50%,
+            transparent 51%
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0 22px,
+            rgba(126, 56, 88, 0.12) 23px 24px,
+            transparent 25px 40px
+        );
+}
+
+html[data-theme="light"] .hero-section::after {
+    color: rgba(198, 83, 128, 0.85);
+}
+
+
+/* PORTFOLIO TITLE */
+
+html[data-theme="light"] .hero-name-top {
+    color: #c65380;
+}
+
+html[data-theme="light"] .title-big {
+    color: #54243b;
+}
+
+
+/* METALLIC ORBIT */
+
+html[data-theme="light"] .title-container::before {
+    border-color: rgba(112, 43, 76, 0.65);
+
+    border-top-color: #b98b9e;
+    border-bottom-color: #ffffff;
+
+    box-shadow:
+        0 2px 3px rgba(112, 43, 76, 0.15),
+        inset 0 2px 3px rgba(255, 255, 255, 0.9);
+}
+
+
+/* DECORATIONS */
+
+html[data-theme="light"] .sparkle,
+html[data-theme="light"] .deco-star {
+    color: #cf668d;
+}
+
+html[data-theme="light"] .side-stars,
+html[data-theme="light"] .pixel-checker,
+html[data-theme="light"] .checker-decoration {
+    color: #9c5874;
+}
+
+html[data-theme="light"] .barcode-tag span {
+    background: #9c5874;
+}
+
+
+/* =========================================
+   16. LIGHT MODE - GLASS SEARCH BAR
+========================================= */
+
+html[data-theme="light"] .portfolio-search-form {
+    background: rgba(255, 255, 255, 0.58);
+
+    border-color: rgba(126, 49, 83, 0.22);
+
+    box-shadow:
+        0 8px 30px rgba(126, 49, 83, 0.07),
+        inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+html[data-theme="light"] .portfolio-search-form:hover {
+    border-color: rgba(201, 79, 126, 0.45);
+}
+
+html[data-theme="light"] .portfolio-search-form:focus-within {
+    background: rgba(255, 255, 255, 0.72);
+
+    border-color: rgba(201, 79, 126, 0.65);
+
+    box-shadow:
+        0 8px 35px rgba(201, 79, 126, 0.13),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+html[data-theme="light"] .portfolio-search-form input {
+    color: #54243b;
+}
+
+html[data-theme="light"] .portfolio-search-form input::placeholder {
+    color: #987489;
+}
+
+html[data-theme="light"] .portfolio-search-form svg {
+    stroke: #c94f7e;
+}
+
+html[data-theme="light"] .portfolio-search-form button {
+    color: #ffffff;
+    background: #c94f7e;
+}
+
+html[data-theme="light"] .portfolio-search-form button:hover {
+    background: #a93e68;
+}
+
+html[data-theme="light"] .portfolio-search-results {
+    background: rgba(255, 248, 250, 0.92);
+
+    border-color: rgba(126, 49, 83, 0.20);
+}
+
+
+/* =========================================
+   17. DARK / LIGHT MODE TOGGLE
+========================================= */
+
+.theme-toggle {
+    position: absolute;
+
+    top: 23px;
+    right: 42px;
+
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 6px 10px;
+
+    color: #fff4f8;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 30px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    backdrop-filter: blur(10px);
+
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    transform: translateY(-2px);
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid #f2a7bf;
+    outline-offset: 4px;
+}
+
+
+/* SLIDER TRACK */
+
+.theme-toggle-track {
+    position: relative;
+
+    display: block;
+
+    width: 34px;
+    height: 18px;
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.25);
+
+    transition: background 0.3s ease;
+}
+
+
+/* SLIDER THUMB */
+
+.theme-toggle-thumb {
+    position: absolute;
+
+    top: 2px;
+    left: 2px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 14px;
+    height: 14px;
+
+    color: #6f0c3d;
+    background: #fff7fa;
+
+    border-radius: 50%;
+
+    font-size: 8px;
+
+    transition: all 0.35s ease;
+}
+
+
+/* LIGHT MODE TOGGLE */
+
+html[data-theme="light"] .theme-toggle {
+    color: #783651;
+
+    background: rgba(255, 255, 255, 0.78);
+
+    border-color: rgba(112, 43, 76, 0.20);
+}
+
+html[data-theme="light"] .theme-toggle-track {
+    background: #e9a9bf;
+}
+
+html[data-theme="light"] .theme-toggle-thumb {
+    transform: translateX(16px);
+
+    color: #c65380;
+    background: #ffffff;
+}
+
+
+/* =========================================
+   18. RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    body {
+        padding: 30px 35px;
+    }
+
+    nav {
+        gap: 17px;
+    }
+
+    nav a {
+        font-size: 0.7rem;
+        letter-spacing: 1px;
+    }
+
+    .clock-display {
+        min-width: 130px;
+        font-size: 0.7rem;
+    }
+
+    .title-big {
+        font-size: 20vw;
+        letter-spacing: 5px;
+    }
+
+    .hero-name-top {
+        font-size: 1rem;
+        letter-spacing: 4px;
+    }
+
+    .footer-star {
+        display: none;
+    }
+
+}
+
+
+/* =========================================
+   19. RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px;
+
+        min-height: 600px;
+        height: 100vh;
+    }
+
+
+    /* HEADER */
+
+    header {
+        align-items: flex-start;
+        flex-direction: column;
+
+        height: 110px;
+    }
+
+
+    /* CLOCK */
+
+    .clock-display {
+        top: 0;
+        left: 0;
+
+        min-width: 130px;
+
+        padding: 8px 12px;
+
+        font-size: 0.65rem;
+    }
+
+
+    /* NAVIGATION */
+
+    nav {
+        top: 55px;
+        left: 0;
+
+        transform: none;
+
+        justify-content: flex-start;
+        flex-wrap: wrap;
+
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 0.58rem;
+        letter-spacing: 0.5px;
+    }
+
+
+    /* HEADER PLUS */
+
+    .header-star {
+        top: 0;
+        right: 0;
+    }
+
+
+    /* SEARCH BAR */
+
+    .portfolio-search-section {
+        padding: 15px 18px 25px;
+    }
+
+    .portfolio-search-form {
+        min-height: 48px;
+
+        padding: 6px 7px 6px 15px;
+
+        gap: 10px;
+    }
+
+    .portfolio-search-form button {
+        padding: 10px 14px;
+        font-size: 9px;
+    }
+
+
+    /* HERO NAME */
+
+    .hero-name-top {
+        top: 30%;
+
+        font-size: 0.75rem;
+        letter-spacing: 3px;
+    }
+
+
+    /* PORTFOLIO TITLE */
+
+    .title-big {
+        font-size: 17vw;
+        letter-spacing: 1px;
+    }
+
+    .title-container {
+        width: 95vw;
+    }
+
+    .title-container::before {
+        height: 65%;
+    }
+
+
+    /* DECORATIVE GLOBE */
+
+    .hero-section::before {
+        width: 110px;
+        height: 90px;
+    }
+
+    .hero-section::after {
+        font-size: 45px;
+    }
+
+
+    /* HIDE SOME DECORATIONS */
+
+    .barcode-tag,
+    .checker-right,
+    .side-stars {
+        display: none;
+    }
+
+
+    /* FOOTER */
+
+    .copyright-text {
+        font-size: 0.52rem;
+    }
+
+    .social-icons {
+        gap: 12px;
+    }
+
+    .social-icons a {
+        font-size: 1.1rem;
+    }
+
+    .footer-star {
+        display: none;
+    }
+
+
+    /* THEME TOGGLE */
+
+    .theme-toggle {
+        top: 0;
+        right: 42px;
+
+        gap: 5px;
+
+        padding: 5px 7px;
+
+        font-size: 7px;
+    }
+
+    .theme-toggle-track {
+        width: 30px;
+        height: 16px;
+    }
+
+    .theme-toggle-thumb {
+        width: 12px;
+        height: 12px;
+    }
+
+    html[data-theme="light"] .theme-toggle-thumb {
+        transform: translateX(14px);
+    }
+
+}
+
+
+/* =========================================
+   20. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+    }
+
+}
